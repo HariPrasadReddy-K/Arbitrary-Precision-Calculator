@@ -1,0 +1,18 @@
+# Compiled executables
+/apc
+/a.out
+*.exe
+
+# Object and dependency files
+*.o
+*.d
+
+# Debug and core dump files
+*.core
+core
+core.*
+
+# Editor and temporary files
+.vscode/
+*.swp
+*~

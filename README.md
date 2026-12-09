@@ -262,13 +262,6 @@ Addition is performed using the traditional digit-by-digit addition algorithm.
 6. Continue until both operands are processed.
 7. Insert the remaining carry, if present.
 
-#### Formula
-
-```c
-sum = digit1 + digit2 + carry;
-carry = sum / 10;
-digit = sum % 10;
-```
 
 #### Example
 
@@ -344,13 +337,6 @@ Instead of storing all partial products simultaneously, the implementation maint
 8. Update the accumulated result.
 9. Repeat until all digits of the second operand are processed.
 
-#### Formula
-
-```c
-product = digit1 * digit2 + carry;
-carry = product / 10;
-digit = product % 10;
-```
 
 #### Example
 
